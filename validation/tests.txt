@@ -1,0 +1,65 @@
+test_dealer_draw_keeps_initial_blackjack_distinct (test_audit.AuditRegressionTests.test_dealer_draw_keeps_initial_blackjack_distinct) ... ok
+test_demo_decks_are_complete (test_audit.AuditRegressionTests.test_demo_decks_are_complete) ... ok
+test_double_push_and_double_bust (test_audit.AuditRegressionTests.test_double_push_and_double_bust) ... ok
+test_exact_budget_and_restart (test_audit.AuditRegressionTests.test_exact_budget_and_restart) ... ok
+test_fol_model_is_a_snapshot (test_audit.AuditRegressionTests.test_fol_model_is_a_snapshot) ... ok
+test_formula_really_controls_engine (test_audit.AuditRegressionTests.test_formula_really_controls_engine) ... ok
+test_invalid_deck_object_is_rejected (test_audit.AuditRegressionTests.test_invalid_deck_object_is_rejected) ... ok
+test_invalid_observation_object_is_rejected (test_audit.AuditRegressionTests.test_invalid_observation_object_is_rejected) ... ok
+test_modal_boolean_formulas (test_audit.AuditRegressionTests.test_modal_boolean_formulas) ... ok
+test_modal_evaluation_controls_visible_diagnostic (test_audit.AuditRegressionTests.test_modal_evaluation_controls_visible_diagnostic) ... ok
+test_no_empty_knowledge_model (test_audit.AuditRegressionTests.test_no_empty_knowledge_model) ... ok
+test_numeric_relation_is_total_on_mixed_domain (test_audit.AuditRegressionTests.test_numeric_relation_is_total_on_mixed_domain) ... ok
+test_partial_split_exhaustion_updates_knowledge (test_audit.AuditRegressionTests.test_partial_split_exhaustion_updates_knowledge) ... ok
+test_quantifier_scope_and_definition_environment (test_audit.AuditRegressionTests.test_quantifier_scope_and_definition_environment) ... ok
+test_results_against_independent_table (test_audit.AuditRegressionTests.test_results_against_independent_table) ... ok
+test_revelation_is_a_restriction_and_truthful (test_audit.AuditRegressionTests.test_revelation_is_a_restriction_and_truthful) ... ok
+test_s5_factivity_and_introspection (test_audit.AuditRegressionTests.test_s5_factivity_and_introspection) ... ok
+test_score_function_is_closed_on_domain (test_audit.AuditRegressionTests.test_score_function_is_closed_on_domain) ... ok
+test_scores_against_enumeration_of_all_ace_values (test_audit.AuditRegressionTests.test_scores_against_enumeration_of_all_ace_values) ... ok
+test_secret_noninterference_after_same_hit (test_audit.AuditRegressionTests.test_secret_noninterference_after_same_hit) ... ok
+test_split_first_hand_bust_second_still_playable (test_audit.AuditRegressionTests.test_split_first_hand_bust_second_still_playable) ... ok
+test_three_demonstrations (test_audit.AuditRegressionTests.test_three_demonstrations) ... ok
+test_bad_bets_and_round_guard (test_blackjack.BlackjackTests.test_bad_bets_and_round_guard) ... ok
+test_both_naturals (test_blackjack.BlackjackTests.test_both_naturals) ... ok
+test_bust (test_blackjack.BlackjackTests.test_bust) ... ok
+test_deck (test_blackjack.BlackjackTests.test_deck) ... ok
+test_double (test_blackjack.BlackjackTests.test_double) ... ok
+test_empty_deck_refunds_every_stage (test_blackjack.BlackjackTests.test_empty_deck_refunds_every_stage) ... ok
+test_insufficient_chips (test_blackjack.BlackjackTests.test_insufficient_chips) ... ok
+test_natural_payment_fractional (test_blackjack.BlackjackTests.test_natural_payment_fractional) ... ok
+test_no_peek_double_loses_full_bet (test_blackjack.BlackjackTests.test_no_peek_double_loses_full_bet) ... ok
+test_no_resplit (test_blackjack.BlackjackTests.test_no_resplit) ... ok
+test_results (test_blackjack.BlackjackTests.test_results) ... ok
+test_s17 (test_blackjack.BlackjackTests.test_s17) ... ok
+test_scores (test_blackjack.BlackjackTests.test_scores) ... ok
+test_split_21_loses_to_natural (test_blackjack.BlackjackTests.test_split_21_loses_to_natural) ... ok
+test_split_aces_finish_and_not_natural (test_blackjack.BlackjackTests.test_split_aces_finish_and_not_natural) ... ok
+test_split_successive (test_blackjack.BlackjackTests.test_split_successive) ... ok
+test_dealer_knows_at_each_world (test_epistemic.EpistemicTests.test_dealer_knows_at_each_world) ... ok
+test_ignorance_not_knowledge_of_negation (test_epistemic.EpistemicTests.test_ignorance_not_knowledge_of_negation) ... ok
+test_known_non_blackjack_with_low_upcard (test_epistemic.EpistemicTests.test_known_non_blackjack_with_low_upcard) ... ok
+test_no_secret_leak (test_epistemic.EpistemicTests.test_no_secret_leak) ... ok
+test_public_hit_filters_worlds (test_epistemic.EpistemicTests.test_public_hit_filters_worlds) ... ok
+test_reject_inconsistent_observation (test_epistemic.EpistemicTests.test_reject_inconsistent_observation) ... ok
+test_relations (test_epistemic.EpistemicTests.test_relations) ... ok
+test_reveal_blackjack (test_epistemic.EpistemicTests.test_reveal_blackjack) ... ok
+test_reveal_six (test_epistemic.EpistemicTests.test_reveal_six) ... ok
+test_worlds_and_multiplicity (test_epistemic.EpistemicTests.test_worlds_and_multiplicity) ... ok
+test_actions (test_fol.FOLTests.test_actions) ... ok
+test_bust_disables_hit (test_fol.FOLTests.test_bust_disables_hit) ... ok
+test_connectives (test_fol.FOLTests.test_connectives) ... ok
+test_empty_domain (test_fol.FOLTests.test_empty_domain) ... ok
+test_functions_assignment_and_shadowing (test_fol.FOLTests.test_functions_assignment_and_shadowing) ... ok
+test_quantifiers (test_fol.FOLTests.test_quantifiers) ... ok
+test_same_rank_not_same_value (test_fol.FOLTests.test_same_rank_not_same_value) ... ok
+test_universal_definition_consistency (test_fol.FOLTests.test_universal_definition_consistency) ... ok
+test_random_complete_rounds (test_integration.IntegrationTests.test_random_complete_rounds) ... ok
+test_ui_import (test_integration.IntegrationTests.test_ui_import) ... ok
+
+----------------------------------------------------------------------
+Ran 58 tests in 5.319s
+
+OK
+
+Code de sortie : 0

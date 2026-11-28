@@ -1,0 +1,67 @@
+JOUEUR : 8♠ 8♦ ; CROUPIER : A♥ et carte cachée
+
+CanSplit(h,s) ↔ (((Hand(h) ∧ State(s)) ∧ Active(h,s) ∧ ∃p ((Player(p) ∧ HandOf(h,p,s) ∧ Turn(p,s))) ∧ (Score(h,s) < 21)) ∧ TwoCards(h,s) ∧ ∃p ((HandOf(h,p,s) ∧ EnoughChips(p,h,s))) ∧ NoSplitYet(s) ∧ ∃c (∃d ((HasCard(h,c,s) ∧ HasCard(h,d,s) ∧ ¬(c = d) ∧ SameRank(c,d)))))
+Décision : autorisée
+VRAI : ((Hand(h) ∧ State(s)) ∧ Active(h,s) ∧ ∃p ((Player(p) ∧ HandOf(h,p,s) ∧ Turn(p,s))) ∧ (Score(h,s) < 21))
+VRAI : TwoCards(h,s)
+VRAI : ∃p ((HandOf(h,p,s) ∧ EnoughChips(p,h,s)))
+VRAI : NoSplitYet(s)
+VRAI : ∃c (∃d ((HasCard(h,c,s) ∧ HasCard(h,d,s) ∧ ¬(c = d) ∧ SameRank(c,d))))
+
+AVANT RÉVÉLATION
+Indéterminé : le joueur ne sait ni si le croupier a un Blackjack, ni s’il n’en a pas.
+
+Cartes connues : 8♠, 8♦, A♥
+
+Inconnu : ordre futur du paquet et carte cachée.
+
+Mondes possibles : 49
+
+Chaque monde propose une carte cachée : A♠, 2♠, 3♠, 4♠, 5♠, 6♠, 7♠, 9♠, 10♠, J♠, Q♠, K♠, 2♥, 3♥, 4♥, 5♥, 6♥, 7♥, 8♥, 9♥, 10♥, J♥, Q♥, K♥, A♦, 2♦, 3♦, 4♦, 5♦, 6♦, 7♦, 9♦, 10♦, J♦, Q♦, K♦, A♣, 2♣, 3♣, 4♣, 5♣, 6♣, 7♣, 8♣, 9♣, 10♣, J♣, Q♣, K♣
+
+K_P(φ) est vrai exactement lorsque φ est vrai dans tous ces mondes.
+
+K_P(DealerHasBlackjack) = FAUX
+
+¬K_P(DealerHasBlackjack) = VRAI
+
+K_P(¬DealerHasBlackjack) = FAUX
+
+¬K_P(¬DealerHasBlackjack) = VRAI
+
+K_P(DealerHiddenCardIsTenValue) = FAUX
+
+K_P(DealerScoreIs17) = FAUX
+
+¬K_P(BJ) ∧ ¬K_P(¬BJ) = VRAI
+
+APRÈS RÉVÉLATION
+Certain : le croupier a un Blackjack naturel.
+
+Cartes connues : 8♠, 8♦, A♥, K♣
+
+Inconnu : ordre futur du paquet.
+
+Mondes possibles : 1
+
+Chaque monde propose une carte cachée : K♣
+
+K_P(φ) est vrai exactement lorsque φ est vrai dans tous ces mondes.
+
+K_P(DealerHasBlackjack) = VRAI
+
+¬K_P(DealerHasBlackjack) = FAUX
+
+K_P(¬DealerHasBlackjack) = FAUX
+
+¬K_P(¬DealerHasBlackjack) = VRAI
+
+K_P(DealerHiddenCardIsTenValue) = VRAI
+
+K_P(DealerScoreIs17) = FAUX
+
+¬K_P(BJ) ∧ ¬K_P(¬BJ) = FAUX
+
+Résultat : Défaite — solde : 90
+
+Code de sortie : 0

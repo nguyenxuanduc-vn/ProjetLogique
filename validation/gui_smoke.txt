@@ -1,0 +1,3 @@
+OK : fenêtre Tk, widgets, diagnostic modal, cinq scénarios des trois démonstrations via les boutons.
+
+Code de sortie : 0
